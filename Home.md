@@ -1,7 +1,7 @@
 # Welcome!
 
 # What IS a NGFW?
-[Wikipedia describes a NGFW](https://en.m.wikipedia.org/wiki/Next-generation_firewall#targetText=A%20next%2Dgeneration%20firewall%20(NGFW,intrusion%20prevention%20system%20(IPS).) as combining a conventional [firewall](https://en.m.wikipedia.org/wiki/Firewall_(computing)) with other network device filtering functions, such as an [application firewall](https://en.m.wikipedia.org/wiki/Application_firewall) using in-line [deep packet inspection](https://en.m.wikipedia.org/wiki/Deep_packet_inspection) (DPI), an [intrusion prevention system](https://en.m.wikipedia.org/wiki/Intrusion_prevention_system) (IPS).
+[Wikipedia describes a NGFW](https://en.m.wikipedia.org/wiki/Next-generation_firewall) as combining a conventional [firewall](https://en.m.wikipedia.org/wiki/Firewall_(computing)) with other network device filtering functions, such as an [application firewall](https://en.m.wikipedia.org/wiki/Application_firewall) using in-line [deep packet inspection](https://en.m.wikipedia.org/wiki/Deep_packet_inspection) (DPI), an [intrusion prevention system](https://en.m.wikipedia.org/wiki/Intrusion_prevention_system) (IPS).
 
 We have DPI within linux, sure. We have an open source repository of apps through [nDPI](https://www.ntop.org/products/deep-packet-inspection/ndpi/) and otherwise... we also have IPS tools like Suricata that are open source. So why aren't there any open source NGFW's?
 
